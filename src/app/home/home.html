@@ -1,0 +1,17 @@
+<div style="max-width: 600px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px">
+  <igx-grid
+    #grid1
+    [data]="data()"
+    primaryKey="ProductID"
+    [autoGenerate]="false"
+    width="500px"
+    height="500px"
+    rowSelection="single"
+    [hideRowSelectors]="true"
+  >
+    <igx-column field="ProductID" header="Product ID"></igx-column>
+    <igx-column field="ReorderLevel" header="ReorderLever" dataType="number"></igx-column>
+    <igx-column field="ProductName" header="ProductName" dataType="string"></igx-column>
+  </igx-grid>
+  <div><button (click)="getRowData()">Get Row Data</button></div>
+</div>
